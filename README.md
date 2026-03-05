@@ -195,7 +195,7 @@ This lab helps prepare for:
 
 ## Author
 
-**Sheniah Ferguson**
+**Sean Ofodile**
 IAM Engineer | Cloud Security Professional
 
 ---
